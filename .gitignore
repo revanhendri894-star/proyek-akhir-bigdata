@@ -1,0 +1,13 @@
+# Dataset besar (±200 MB) tidak di-commit ke Git
+data_proyek/
+*.csv
+*.json
+*.parquet
+
+# File sementara Jupyter, Python, dan Spark
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
